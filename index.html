@@ -1,1 +1,56 @@
-game here soon
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker Clicker</title>
+    <!-- Link our CSS file -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <!-- Main container for the game -->
+    <div class="container">
+        <!-- GAME STATS SECTION -->
+        <!-- This shows your score and how much each click is worth -->
+        <div class="stats">
+            <h1>🎮 Clicker Clicker</h1>
+            
+            <!-- Total Score Display -->
+            <div class="score-box">
+                <p>Total Score</p>
+                <h2 id="totalScore">0</h2>
+            </div>
+            
+            <!-- Points Per Click Display -->
+            <div class="points-box">
+                <p>Points Per Click</p>
+                <h3 id="pointsPerClick">1</h3>
+            </div>
+        </div>
+
+        <!-- UPGRADE SECTION -->
+        <!-- This button lets you buy upgrades to get more points per click -->
+        <div class="upgrade-section">
+            <button id="upgradeBtn" class="upgrade-button">
+                ⬆️ Upgrade<br>
+                <span class="upgrade-cost">Cost: 10 pts</span>
+            </button>
+        </div>
+
+        <!-- CLICKERS SECTION -->
+        <!-- These are the buttons you need to click! There are 6-7 different clickers -->
+        <div class="clickers-grid">
+            <button class="clicker" data-clicker="1">Click Me!</button>
+            <button class="clicker" data-clicker="2">Click Me!</button>
+            <button class="clicker" data-clicker="3">Click Me!</button>
+            <button class="clicker" data-clicker="4">Click Me!</button>
+            <button class="clicker" data-clicker="5">Click Me!</button>
+            <button class="clicker" data-clicker="6">Click Me!</button>
+            <button class="clicker" data-clicker="7">Click Me!</button>
+        </div>
+    </div>
+
+    <!-- Link our JavaScript file -->
+    <script src="main.js"></script>
+</body>
+</html>
